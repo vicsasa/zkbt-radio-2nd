@@ -118,6 +118,15 @@ const SHOW = {
 
 const EPISODES = [
   {
+    number: 15,
+    title: "俗物ラジオ2nd【押尾＆トロオドン】No 15",
+    date: "2026-12-13",
+    youtubeId: "gZ8BAaB9ew8",
+    people: ["押尾", "トロオドン"],
+    tags: [],
+    description: "",
+  },
+  {
     number: 14,
     title: "俗物ラジオ2nd【押尾＆トロオドン】No 14",
     date: "2026-12-02",
